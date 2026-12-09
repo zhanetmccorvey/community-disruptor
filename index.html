@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Community Disruptor</title>
+<meta name="description" content="Come for the stories. Follow the journey. A social-impact media platform hosted by Zhane McCorvey.">
+<meta name="theme-color" content="#121110">
+<meta property="og:title" content="The Community Disruptor">
+<meta property="og:description" content="Come for the stories. Follow the journey. Hosted by Zhane McCorvey.">
+<meta property="og:image" content="img/tree.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFC83D'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial' font-weight='900' font-size='34' text-anchor='middle' fill='%23191919'%3ECD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<main class="scroll" id="scroll">
+
+<section class="screen" id="home">
+<div class="hero">
+<div class="mont">
+<img src="img/tree.jpg" alt=""><img src="img/maracas.jpg" alt=""><img src="img/choir.jpg" alt=""><img src="img/barbershop.jpg" alt=""><img src="img/cooking.jpg" alt=""><img src="img/volunteers.jpg" alt="">
+</div>
+<div class="shade"></div>
+<div class="logo">
+<p class="os t1">The Community</p>
+<p class="os box">Disruptor</p>
+<p class="tag">Come for the stories. Follow the journey.</p>
+</div>
+<div class="feat">
+<p class="kicker" style="color:var(--yellow)">Featured mini-series</p>
+<p class="os">The Community Disruptor Presents</p>
+<div class="row">
+<button class="btn y" data-ep="0"><svg width="16" height="16" viewBox="0 0 24 24" fill="#191919" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>Watch episode 1</button>
+<button class="btn o" data-go="watch">All episodes</button>
+</div>
+</div>
+</div>
+<div class="sec" style="padding-top:24px">
+<h2 class="os">Your host</h2>
+<button class="card hostcard" data-go="about">
+<img src="img/zhane.jpg" alt="Zhane McCorvey">
+<span><span class="os" style="display:block">Zhane McCorvey</span><span class="s">Founder &amp; host. He visits the work and brings you along.</span></span>
+</button>
+</div>
+<div class="sec">
+<h2 class="os">Three ways in</h2>
+<button class="lane os" style="background:var(--yellow)" data-go="watch">Watch · hosted mini-series</button>
+<button class="lane os" style="background:var(--teal)" data-go="explore">Explore · people &amp; places</button>
+<button class="lane os" style="background:var(--coral)" data-go="read">Read · the Disruptor Journal</button>
+</div>
+<div class="sec">
+<div class="journey">
+<p class="kicker">Follow the journey</p>
+<p class="os">Next stop: [city or organization]</p>
+<p>See where Zhane is headed next and what he is learning along the way.</p>
+</div>
+</div>
+<div class="sec">
+<h2 class="os">From the field</h2>
+<div id="fieldList"></div>
+</div>
+</section>
+
+<section class="screen" id="watch">
+<div class="pad">
+<p class="kicker" style="color:var(--yellow)">The Community Disruptor Presents</p>
+<h1 class="os">Episodes</h1>
+<p class="sub">5–8 minute hosted episodes. Pilot titles below are placeholders.</p>
+<div id="epList"></div>
+</div>
+</section>
+
+<section class="screen" id="episode">
+<div class="player">
+<img id="epImg" src="img/garden.jpg" alt="">
+<div class="dim"></div>
+<button class="back" data-go="watch" aria-label="Back to episodes"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4EFE6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button class="play" aria-label="Play episode"><svg width="26" height="26" viewBox="0 0 24 24" fill="#191919" aria-hidden="true"><path d="M8 4l13 8-13 8z"/></svg></button>
+<div class="bar"><i></i></div>
+</div>
+<div class="sec" style="padding-top:18px">
+<p class="kicker" style="color:var(--yellow)" id="epLabel"></p>
+<p class="os" style="font-size:28px;line-height:1.05;margin-top:6px" id="epTitle"></p>
+<p class="sub" style="font-size:13px;line-height:1.5">Zhane visits [organization name], experiences the work firsthand and meets the people behind it.</p>
+<h2 class="os" style="font-size:18px;margin:22px 0 8px">Chapters</h2>
+<div id="beatList"></div>
+<div class="card" style="margin-top:20px;padding:14px">
+<p class="kicker" style="color:var(--teal)">Go deeper</p>
+<p style="margin-top:6px;font-size:13px;line-height:1.45">Field notes from this visit in the Disruptor Journal, plus links to the featured organization.</p>
+</div>
+</div>
+</section>
+
+<section class="screen" id="read">
+<div class="pad">
+<p class="kicker" style="color:var(--coral)">The deeper look</p>
+<h1 class="os">The Disruptor Journal</h1>
+<p class="sub">Field notes, commentary and interviews from every visit, plus research from Disruptor Insights. Sample headlines are placeholders.</p>
+<div class="toggle">
+<button class="chip c on" data-read="0">Journal</button>
+<button class="chip c" data-read="1">Insights</button>
+</div>
+<div id="readList" style="margin-top:6px"></div>
+</div>
+</section>
+
+<section class="screen" id="explore">
+<div class="pad">
+<h1 class="os" style="margin-top:0">Explore</h1>
+<label for="q" style="position:absolute;left:-9999px">Search</label>
+<input id="q" class="search" placeholder="Search people, places, causes">
+<div class="chips" id="chips"></div>
+<div class="tiles" id="tiles"></div>
+<div class="nominate">
+<p class="os">Know a disruptor?</p>
+<p>Every community has one. Tell us whose story should be next.</p>
+<button>Nominate a story</button>
+</div>
+</div>
+</section>
+
+<section class="screen" id="about">
+<div class="portrait">
+<img src="img/zhane.jpg" alt="Zhane McCorvey">
+<div class="fadeb"></div>
+<p class="os hosttag">Hosted by Zhane McCorvey</p>
+</div>
+<div class="sec bio" style="padding-top:16px">
+<h1 class="os">Zhane McCorvey</h1>
+<p class="role">Founder · Host · Executive Producer</p>
+<p class="os hl">The builder who became a guest</p>
+<p class="t">Zhane has always been the guy who builds things. He founded <b>Facing American Inequalities Responsibly (FAIR)</b>, a youth-led nonprofit, and spent years designing programs, organizing initiatives and pulling partners into the same room.</p>
+<p class="t">Along the way he noticed something: the best work he saw almost never traveled past the people already in that room. So he flipped roles. Now he shows up as the guest, rolls up his sleeves, asks the questions you would ask, and brings you along for the ride.</p>
+<h2 class="os">Fast facts</h2>
+<div class="facts" id="facts"></div>
+<h2 class="os">Our approach</h2>
+<p class="t" style="font-size:13px;color:var(--muted)">An independent host visits, experiences the work and brings you along. Organizations tell their own stories well; we add an outside view.</p>
+<p class="quote">“Every community has a disruptor. Every disruptor has a story.”</p>
+<p class="fine">Concept prototype. Episode titles, headlines and organizations are placeholders. Community photos are illustrative stock images from Pexels; people shown are not affiliated with this project.</p>
+</div>
+</section>
+
+</main>
+<nav id="nav" aria-label="Main"></nav>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
