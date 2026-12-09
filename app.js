@@ -1,4 +1,6 @@
 (function () {
+  var setH = function () { document.documentElement.style.setProperty('--app-h', window.innerHeight + 'px'); };
+  setH(); window.addEventListener('resize', setH); window.addEventListener('orientationchange', setH);
   var Y = '#FFC83D', T = '#20C9B6', C = '#FF6358';
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var $ = function (id) { return document.getElementById(id); };
